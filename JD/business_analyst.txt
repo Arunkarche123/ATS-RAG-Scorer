@@ -1,0 +1,106 @@
+JOB TITLE
+Business Analyst
+
+JOB SUMMARY
+We are looking for an entry-level Business Analyst to understand
+business requirements, analyze processes and data, and support
+stakeholders in making informed business decisions. The candidate
+should have strong analytical, communication, documentation, and
+problem-solving skills.
+
+EXPERIENCE
+0-2 years of experience.
+Fresh graduates with business analysis projects, internships,
+or relevant certifications are encouraged to apply.
+
+KEY RESPONSIBILITIES
+- Gather and document business requirements.
+- Communicate with business stakeholders.
+- Analyze business processes.
+- Identify process improvements.
+- Prepare business requirement documents.
+- Create reports and dashboards.
+- Analyze business data.
+- Define functional requirements.
+- Assist in user acceptance testing.
+- Track project requirements.
+- Prepare presentations and analytical reports.
+- Collaborate with technical and business teams.
+
+REQUIRED TECHNICAL SKILLS
+- Microsoft Excel
+- SQL
+- Data Analysis
+- Business Requirements
+- Requirement Gathering
+- Documentation
+- Data Visualization
+- Reporting
+
+PREFERRED TECHNICAL SKILLS
+- Power BI
+- Tableau
+- Jira
+- Confluence
+- PowerPoint
+- Python
+- Agile
+- Scrum
+- Business Process Modeling
+
+PROGRAMMING LANGUAGES
+- Basic SQL
+- Basic Python is an advantage
+
+TOOLS AND TECHNOLOGIES
+- Microsoft Excel
+- Power BI
+- Tableau
+- Jira
+- Confluence
+- Microsoft PowerPoint
+
+DATABASE SKILLS
+- Basic SQL
+- SELECT statements
+- Filtering
+- Aggregations
+- JOIN operations
+- Data extraction
+
+BUSINESS ANALYSIS SKILLS
+- Requirement gathering
+- Requirement documentation
+- Stakeholder management
+- Process analysis
+- Gap analysis
+- Business process improvement
+- User acceptance testing
+- Functional requirements
+- Use cases
+
+EDUCATION
+Bachelor's degree in Computer Science, Information Technology,
+Business Administration, Engineering, Economics, Statistics,
+or a related field.
+
+SOFT SKILLS
+- Communication
+- Analytical thinking
+- Presentation skills
+- Problem solving
+- Stakeholder management
+- Teamwork
+- Documentation
+- Attention to detail
+
+KEYWORDS
+Business Analyst, Business Analysis, Requirement Gathering,
+Business Requirements, SQL, Excel, Power BI, Tableau,
+Data Analysis, Reporting, Stakeholder Management, Agile,
+Process Improvement, Documentation.
+
+ATS IMPORTANT TERMS
+Business Analysis, Requirement Gathering, Business Requirements,
+SQL, Excel, Power BI, Tableau, Stakeholder Management,
+Process Improvement, Agile, Scrum, UAT, Documentation.

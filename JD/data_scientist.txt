@@ -1,0 +1,115 @@
+JOB TITLE
+Data Scientist
+
+JOB SUMMARY
+We are looking for an entry-level Data Scientist to analyze complex
+datasets, develop machine learning models, and generate actionable
+insights. The candidate should have a strong foundation in Python,
+statistics, data preprocessing, machine learning, and model evaluation.
+
+EXPERIENCE
+0-2 years of experience.
+Fresh graduates with machine learning projects, internships,
+research work, or relevant certifications are encouraged to apply.
+
+KEY RESPONSIBILITIES
+- Collect and preprocess datasets for analytical and machine learning tasks.
+- Perform exploratory data analysis.
+- Identify patterns and relationships within datasets.
+- Engineer relevant features for machine learning models.
+- Develop supervised and unsupervised machine learning models.
+- Train, validate, and evaluate predictive models.
+- Perform model selection and hyperparameter tuning.
+- Analyze model performance using appropriate evaluation metrics.
+- Communicate findings through visualizations and reports.
+- Document experiments, methodologies, and results.
+- Collaborate with data analysts, engineers, and business teams.
+
+REQUIRED TECHNICAL SKILLS
+- Python
+- Pandas
+- NumPy
+- Statistics
+- Probability
+- Data Cleaning
+- Exploratory Data Analysis
+- Machine Learning
+- Feature Engineering
+- Model Evaluation
+
+PREFERRED TECHNICAL SKILLS
+- Scikit-learn
+- TensorFlow
+- PyTorch
+- SQL
+- Power BI
+- Tableau
+- Natural Language Processing
+- Deep Learning
+
+PROGRAMMING LANGUAGES
+- Python
+- SQL
+
+TOOLS AND TECHNOLOGIES
+- Jupyter Notebook
+- Git
+- GitHub
+- MySQL
+- PostgreSQL
+
+DATABASE SKILLS
+- SQL queries
+- Joins
+- Aggregations
+- Filtering
+- Subqueries
+- Data extraction
+
+FRAMEWORKS AND LIBRARIES
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- TensorFlow
+- PyTorch
+
+MACHINE LEARNING SKILLS
+- Linear Regression
+- Logistic Regression
+- Decision Trees
+- Random Forest
+- K-Nearest Neighbors
+- Support Vector Machines
+- Clustering
+- Classification
+- Regression
+- Model Evaluation
+- Cross Validation
+- Hyperparameter Tuning
+- Feature Engineering
+
+EDUCATION
+Bachelor's or Master's degree in Computer Science, Information
+Technology, Data Science, Artificial Intelligence, Statistics,
+Mathematics, or a related field.
+
+SOFT SKILLS
+- Analytical thinking
+- Problem solving
+- Research mindset
+- Communication
+- Curiosity
+- Attention to detail
+- Team collaboration
+
+KEYWORDS
+Data Scientist, Machine Learning, Python, Statistics, Pandas,
+NumPy, Scikit-learn, Feature Engineering, Model Evaluation,
+Predictive Modeling, Data Science, EDA, SQL, Deep Learning.
+
+ATS IMPORTANT TERMS
+Python, Machine Learning, Statistics, Pandas, NumPy, Scikit-learn,
+Feature Engineering, Model Evaluation, Predictive Modeling,
+Classification, Regression, Clustering, SQL, Data Science.

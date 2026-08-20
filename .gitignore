@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Personal resumes
+Resume/*.pdf
+Resume/*.docx
+
+# Temporary files
+*.tmp
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

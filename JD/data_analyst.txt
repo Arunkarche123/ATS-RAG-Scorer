@@ -1,0 +1,99 @@
+JOB TITLE
+Data Analyst
+
+JOB SUMMARY
+We are looking for an entry-level Data Analyst who can collect,
+clean, analyze, and interpret data to support business decision-making.
+The candidate should be comfortable working with structured datasets,
+creating reports and dashboards, and communicating analytical insights.
+
+EXPERIENCE
+0-2 years of experience.
+Fresh graduates with relevant academic projects, internships, or
+certifications are encouraged to apply.
+
+KEY RESPONSIBILITIES
+- Collect and organize data from multiple sources.
+- Clean and preprocess structured and unstructured datasets.
+- Write SQL queries to extract and analyze data.
+- Perform exploratory data analysis.
+- Identify trends, patterns, and anomalies in business data.
+- Create dashboards and reports for business stakeholders.
+- Develop data visualizations using Power BI or Tableau.
+- Prepare recurring and ad-hoc analytical reports.
+- Validate data accuracy and identify data quality issues.
+- Communicate analytical findings clearly.
+- Work with business teams to understand reporting requirements.
+
+REQUIRED TECHNICAL SKILLS
+- SQL
+- Microsoft Excel
+- Python
+- Pandas
+- Data Cleaning
+- Exploratory Data Analysis
+- Data Visualization
+- Basic Statistics
+- Dashboard Development
+
+PREFERRED TECHNICAL SKILLS
+- Power BI
+- Tableau
+- Power Query
+- DAX
+- MySQL
+- PostgreSQL
+- Advanced Excel
+- Basic Machine Learning
+
+PROGRAMMING LANGUAGES
+- Python
+- SQL
+
+TOOLS AND TECHNOLOGIES
+- Microsoft Excel
+- Power BI
+- Tableau
+- Jupyter Notebook
+- MySQL
+- PostgreSQL
+- Git
+
+DATABASE SKILLS
+- SELECT statements
+- WHERE and GROUP BY
+- JOIN operations
+- Subqueries
+- Aggregate functions
+- Window functions
+- Data filtering and sorting
+- Database analysis
+
+FRAMEWORKS AND LIBRARIES
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+EDUCATION
+Bachelor's degree in Computer Science, Information Technology,
+Data Science, Statistics, Engineering, Mathematics, or a related field.
+
+SOFT SKILLS
+- Analytical thinking
+- Problem solving
+- Communication
+- Attention to detail
+- Business understanding
+- Time management
+- Teamwork
+
+KEYWORDS
+Data Analyst, Data Analysis, SQL, Excel, Python, Pandas, Power BI,
+Tableau, Data Visualization, Dashboard, Reporting, Statistics,
+Data Cleaning, EDA, MySQL, Data Quality, Business Intelligence.
+
+ATS IMPORTANT TERMS
+SQL, Python, Excel, Power BI, Tableau, Pandas, Data Visualization,
+Dashboard, Data Analysis, Reporting, Statistics, Data Cleaning,
+Business Intelligence, Data Quality, MySQL.

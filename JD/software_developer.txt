@@ -1,0 +1,114 @@
+JOB TITLE
+Software Developer
+
+JOB SUMMARY
+We are looking for an entry-level Software Developer to design,
+develop, test, debug, and maintain software applications. The candidate
+should have strong programming fundamentals, knowledge of data
+structures and algorithms, object-oriented programming, databases,
+and software development practices.
+
+EXPERIENCE
+0-2 years of experience.
+Fresh graduates with software development projects or internships
+are encouraged to apply.
+
+KEY RESPONSIBILITIES
+- Develop and maintain software applications.
+- Write clean, readable, and maintainable code.
+- Implement application features.
+- Debug and resolve software issues.
+- Participate in code reviews.
+- Write unit tests.
+- Work with databases and APIs.
+- Follow software development best practices.
+- Document technical solutions.
+- Collaborate with developers, testers, and business teams.
+- Participate in Agile development processes.
+
+REQUIRED TECHNICAL SKILLS
+- Programming fundamentals
+- Object-Oriented Programming
+- Data Structures
+- Algorithms
+- Database fundamentals
+- SQL
+- Git
+- Debugging
+- Problem Solving
+
+PREFERRED TECHNICAL SKILLS
+- Java
+- Python
+- JavaScript
+- TypeScript
+- C++
+- REST APIs
+- React
+- Node.js
+- Spring Boot
+- Docker
+
+PROGRAMMING LANGUAGES
+- Java
+- Python
+- JavaScript
+- C++
+- TypeScript
+
+DATABASE SKILLS
+- SQL
+- MySQL
+- PostgreSQL
+- Database design
+- Joins
+- Indexing
+- CRUD operations
+
+SOFTWARE DEVELOPMENT SKILLS
+- Object-Oriented Programming
+- Data Structures
+- Algorithms
+- Version Control
+- Debugging
+- Unit Testing
+- API Integration
+- Software Development Life Cycle
+
+TOOLS AND TECHNOLOGIES
+- Git
+- GitHub
+- VS Code
+- IntelliJ IDEA
+- Postman
+- Docker
+
+FRAMEWORKS AND LIBRARIES
+- Spring Boot
+- React
+- Node.js
+- Express
+- FastAPI
+
+EDUCATION
+Bachelor's degree in Computer Science, Information Technology,
+Computer Engineering, Software Engineering, or a related field.
+
+SOFT SKILLS
+- Problem solving
+- Logical thinking
+- Communication
+- Teamwork
+- Time management
+- Adaptability
+- Attention to detail
+
+KEYWORDS
+Software Developer, Software Engineer, Java, Python, JavaScript,
+OOP, Data Structures, Algorithms, SQL, Git, REST API, Debugging,
+Unit Testing, React, Spring Boot, Node.js.
+
+ATS IMPORTANT TERMS
+Java, Python, JavaScript, Object-Oriented Programming,
+Data Structures, Algorithms, SQL, Git, REST API, Debugging,
+Unit Testing, React, Spring Boot, Node.js.

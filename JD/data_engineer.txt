@@ -1,0 +1,106 @@
+JOB TITLE
+Data Engineer
+
+JOB SUMMARY
+We are looking for an entry-level Data Engineer to help build,
+maintain, and optimize data pipelines and data infrastructure.
+The candidate should understand databases, SQL, Python, ETL processes,
+data transformation, and data warehousing concepts.
+
+EXPERIENCE
+0-2 years of experience.
+Fresh graduates with data engineering projects or internships
+are encouraged to apply.
+
+KEY RESPONSIBILITIES
+- Develop and maintain data pipelines.
+- Extract data from databases, APIs, and other sources.
+- Transform and clean data for analytical use.
+- Load processed data into databases or data warehouses.
+- Write optimized SQL queries.
+- Monitor data pipelines and resolve failures.
+- Perform data validation and quality checks.
+- Support ETL and ELT workflows.
+- Work with structured and semi-structured data.
+- Document data pipelines and processes.
+- Collaborate with data analysts and data scientists.
+
+REQUIRED TECHNICAL SKILLS
+- Python
+- SQL
+- ETL
+- Data Pipelines
+- Data Cleaning
+- Data Transformation
+- Relational Databases
+- Data Warehousing
+- Git
+
+PREFERRED TECHNICAL SKILLS
+- Apache Spark
+- Apache Airflow
+- AWS
+- Azure
+- Google Cloud
+- Docker
+- Kafka
+- Snowflake
+- Databricks
+
+PROGRAMMING LANGUAGES
+- Python
+- SQL
+- Basic Java or Scala is an advantage
+
+TOOLS AND TECHNOLOGIES
+- MySQL
+- PostgreSQL
+- Git
+- GitHub
+- Docker
+- Apache Airflow
+- Apache Spark
+
+DATABASE SKILLS
+- Relational databases
+- SQL
+- Joins
+- Indexing
+- Views
+- Stored procedures
+- Query optimization
+- Database normalization
+
+DATA ENGINEERING CONCEPTS
+- ETL
+- ELT
+- Batch processing
+- Data pipelines
+- Data integration
+- Data warehousing
+- Data lakes
+- Data quality
+- Data validation
+
+EDUCATION
+Bachelor's degree in Computer Science, Information Technology,
+Computer Engineering, Data Engineering, or a related field.
+
+SOFT SKILLS
+- Problem solving
+- Attention to detail
+- Logical thinking
+- Communication
+- Teamwork
+- Troubleshooting
+- Documentation
+
+KEYWORDS
+Data Engineer, Python, SQL, ETL, ELT, Data Pipeline,
+Data Warehouse, Data Lake, Apache Spark, Airflow, AWS,
+Azure, PostgreSQL, MySQL, Data Transformation.
+
+ATS IMPORTANT TERMS
+Python, SQL, ETL, ELT, Data Pipelines, Data Warehousing,
+Apache Spark, Apache Airflow, AWS, Azure, PostgreSQL,
+MySQL, Data Integration, Data Quality, Data Transformation.

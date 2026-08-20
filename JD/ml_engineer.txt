@@ -1,0 +1,111 @@
+JOB TITLE
+Machine Learning Engineer
+
+JOB SUMMARY
+We are looking for an entry-level Machine Learning Engineer to develop,
+train, evaluate, and deploy machine learning models. The candidate
+should have strong Python programming skills and knowledge of machine
+learning algorithms, model evaluation, preprocessing, and deployment.
+
+EXPERIENCE
+0-2 years of experience.
+Fresh graduates with machine learning, deep learning, or AI projects
+are encouraged to apply.
+
+KEY RESPONSIBILITIES
+- Develop machine learning models for business problems.
+- Prepare and preprocess datasets.
+- Perform feature engineering.
+- Train and evaluate machine learning models.
+- Compare different algorithms.
+- Optimize model performance.
+- Implement machine learning pipelines.
+- Develop APIs or applications for model inference.
+- Monitor model performance.
+- Document models and experiments.
+- Collaborate with software engineers and data scientists.
+
+REQUIRED TECHNICAL SKILLS
+- Python
+- Machine Learning
+- Data Preprocessing
+- Feature Engineering
+- Model Evaluation
+- Scikit-learn
+- Statistics
+- Git
+- Problem Solving
+
+PREFERRED TECHNICAL SKILLS
+- TensorFlow
+- PyTorch
+- Deep Learning
+- NLP
+- Computer Vision
+- Docker
+- FastAPI
+- Flask
+- MLflow
+- Cloud Platforms
+
+PROGRAMMING LANGUAGES
+- Python
+- Basic SQL
+
+TOOLS AND TECHNOLOGIES
+- Jupyter Notebook
+- Git
+- GitHub
+- Docker
+- VS Code
+
+FRAMEWORKS AND LIBRARIES
+- Scikit-learn
+- TensorFlow
+- PyTorch
+- Pandas
+- NumPy
+- OpenCV
+- FastAPI
+- Flask
+
+MACHINE LEARNING SKILLS
+- Classification
+- Regression
+- Clustering
+- Feature Engineering
+- Model Selection
+- Cross Validation
+- Hyperparameter Tuning
+- Model Evaluation
+- Predictive Modeling
+
+DEEP LEARNING SKILLS
+- Neural Networks
+- CNN
+- Transfer Learning
+- Basic NLP
+- Basic Computer Vision
+
+EDUCATION
+Bachelor's degree in Computer Science, Information Technology,
+Artificial Intelligence, Machine Learning, Data Science,
+Computer Engineering, or a related field.
+
+SOFT SKILLS
+- Analytical thinking
+- Problem solving
+- Programming mindset
+- Communication
+- Teamwork
+- Continuous learning
+
+KEYWORDS
+Machine Learning Engineer, Python, Machine Learning, Scikit-learn,
+TensorFlow, PyTorch, Deep Learning, NLP, Computer Vision,
+Feature Engineering, Model Deployment, Model Evaluation.
+
+ATS IMPORTANT TERMS
+Python, Machine Learning, Scikit-learn, TensorFlow, PyTorch,
+Deep Learning, Feature Engineering, Model Evaluation, NLP,
+Computer Vision, Model Deployment, Docker, FastAPI.

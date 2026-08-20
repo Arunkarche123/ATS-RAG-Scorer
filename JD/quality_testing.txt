@@ -1,0 +1,123 @@
+JOB TITLE
+Quality Assurance and Software Testing Engineer
+
+JOB SUMMARY
+We are looking for an entry-level Quality Assurance and Software
+Testing Engineer to ensure software applications meet functional,
+performance, usability, and quality requirements. The candidate
+should understand software testing methodologies, test case
+design, defect management, and software development life cycle.
+
+EXPERIENCE
+0-2 years of experience.
+Fresh graduates with software testing projects, internships,
+or relevant certifications are encouraged to apply.
+
+KEY RESPONSIBILITIES
+- Understand software requirements and specifications.
+- Create test scenarios and test cases.
+- Execute manual and automated tests.
+- Identify, document, and track software defects.
+- Perform functional and regression testing.
+- Perform integration and system testing.
+- Validate application functionality.
+- Collaborate with developers to resolve defects.
+- Perform API testing.
+- Maintain testing documentation.
+- Participate in Agile and Scrum activities.
+- Support continuous quality improvement.
+
+REQUIRED TECHNICAL SKILLS
+- Manual Testing
+- Software Testing
+- Test Case Design
+- Defect Tracking
+- Functional Testing
+- Regression Testing
+- SDLC
+- STLC
+- SQL
+- API Testing
+
+PREFERRED TECHNICAL SKILLS
+- Selenium
+- Postman
+- Java
+- Python
+- JUnit
+- TestNG
+- Jira
+- Cypress
+- Playwright
+- Automation Testing
+
+TESTING SKILLS
+- Functional Testing
+- Regression Testing
+- Integration Testing
+- System Testing
+- Smoke Testing
+- Sanity Testing
+- User Acceptance Testing
+- API Testing
+- Database Testing
+- Automation Testing
+
+DATABASE SKILLS
+- SQL
+- MySQL
+- PostgreSQL
+- Data validation
+- Database testing
+- Query execution
+
+TOOLS AND TECHNOLOGIES
+- Jira
+- Postman
+- Selenium
+- Git
+- GitHub
+- TestNG
+- JUnit
+- Cypress
+
+PROGRAMMING LANGUAGES
+- Java
+- Python
+- JavaScript
+
+SOFTWARE TESTING CONCEPTS
+- Software Development Life Cycle
+- Software Testing Life Cycle
+- Test Planning
+- Test Cases
+- Test Scenarios
+- Defect Life Cycle
+- Severity and Priority
+- Regression Testing
+- Functional Testing
+- Automation Testing
+
+EDUCATION
+Bachelor's degree in Computer Science, Information Technology,
+Computer Engineering, Software Engineering, or a related field.
+
+SOFT SKILLS
+- Attention to detail
+- Analytical thinking
+- Problem solving
+- Communication
+- Teamwork
+- Documentation
+- Patience
+- Logical thinking
+
+KEYWORDS
+QA Engineer, Quality Assurance, Software Testing, Manual Testing,
+Automation Testing, Selenium, API Testing, Postman, SQL, Jira,
+Test Cases, Regression Testing, Functional Testing, Defect Tracking.
+
+ATS IMPORTANT TERMS
+Manual Testing, Automation Testing, Selenium, API Testing,
+Postman, SQL, Jira, Test Cases, Regression Testing,
+Functional Testing, Defect Tracking, SDLC, STLC, Quality Assurance.

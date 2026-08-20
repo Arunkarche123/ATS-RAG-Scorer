@@ -1,0 +1,108 @@
+JOB TITLE
+AI Engineer
+
+JOB SUMMARY
+We are looking for an entry-level AI Engineer to develop and integrate
+artificial intelligence solutions into applications. The candidate
+should have knowledge of Python, machine learning, deep learning,
+natural language processing, generative AI, and AI application
+development.
+
+EXPERIENCE
+0-2 years of experience.
+Fresh graduates with AI/ML projects, generative AI projects,
+internships, or relevant certifications are encouraged to apply.
+
+KEY RESPONSIBILITIES
+- Develop AI and machine learning applications.
+- Prepare and preprocess datasets.
+- Implement machine learning and deep learning models.
+- Work with natural language processing applications.
+- Develop AI-powered applications.
+- Implement Retrieval-Augmented Generation systems.
+- Work with embeddings and vector databases.
+- Integrate AI models into applications.
+- Evaluate model performance.
+- Develop prototypes and proof-of-concept solutions.
+- Document AI systems and experiments.
+
+REQUIRED TECHNICAL SKILLS
+- Python
+- Machine Learning
+- Deep Learning
+- Natural Language Processing
+- Generative AI
+- Data Processing
+- Git
+- Basic Statistics
+
+PREFERRED TECHNICAL SKILLS
+- RAG
+- Large Language Models
+- Embeddings
+- Vector Databases
+- LangChain
+- Hugging Face
+- TensorFlow
+- PyTorch
+- FAISS
+- ChromaDB
+- Streamlit
+
+PROGRAMMING LANGUAGES
+- Python
+- Basic SQL
+
+AI AND MACHINE LEARNING SKILLS
+- Supervised Learning
+- Unsupervised Learning
+- Neural Networks
+- Deep Learning
+- NLP
+- Generative AI
+- LLM Applications
+- Prompt Engineering
+- Embeddings
+- Retrieval-Augmented Generation
+
+TOOLS AND TECHNOLOGIES
+- Jupyter Notebook
+- Git
+- GitHub
+- Hugging Face
+- Streamlit
+- FAISS
+- ChromaDB
+
+FRAMEWORKS AND LIBRARIES
+- PyTorch
+- TensorFlow
+- Scikit-learn
+- Transformers
+- LangChain
+- Pandas
+- NumPy
+
+EDUCATION
+Bachelor's degree in Computer Science, Information Technology,
+Artificial Intelligence, Machine Learning, Data Science,
+Computer Engineering, or a related field.
+
+SOFT SKILLS
+- Problem solving
+- Analytical thinking
+- Curiosity
+- Research ability
+- Communication
+- Teamwork
+- Continuous learning
+
+KEYWORDS
+AI Engineer, Artificial Intelligence, Machine Learning,
+Deep Learning, NLP, Generative AI, LLM, RAG, Embeddings,
+Vector Database, Python, Hugging Face, LangChain, FAISS.
+
+ATS IMPORTANT TERMS
+Python, Artificial Intelligence, Machine Learning, Deep Learning,
+NLP, Generative AI, LLM, RAG, Embeddings, Vector Database,
+Hugging Face, LangChain, FAISS, PyTorch, TensorFlow.
