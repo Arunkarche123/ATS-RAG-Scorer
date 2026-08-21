@@ -310,7 +310,7 @@ To add a role:
 - Requires **Ollama running locally** — there's no hosted/cloud fallback for the AI analysis step.
 - The score is a **guideline, not a guarantee** — real ATS platforms use proprietary, undisclosed algorithms.
 - Currently supports **PDF resumes only**; scanned/image-based PDFs with no extractable text won't work.
-- One resume and one role are analyzed at a time — no batch mode or history yet.
+- One resume and one role are analyzed at a time — no batch mode or history yet..
 
 ---
 
